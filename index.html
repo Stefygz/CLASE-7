@@ -1,0 +1,110 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Forms</h1>
+
+    <form id="formulario">
+
+        <div>
+            <label for="Nombre">Nombre:</label>
+            <input type="text" id="Nombre"
+             name="Nombre"
+             placeholder="Escriba su Nombre">
+        </div>
+
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+             name="email"
+             placeholder="Escriba su Email">
+        </div>
+
+        <div>
+            <label for="contraseña">Contraseña:</label>
+            <input type="password" id="contraseña"
+             name="Nombre"
+             placeholder="Escriba su Contraseña">
+        </div>
+
+         <div>
+            <label for="telefono">Telefono:</label>
+            <input type="number" 
+            id="Telefono" name="telefono" 
+            placeholder="8888-88888">
+        </div>
+
+        <div>
+            <label for="fecha">Fecha:</label>
+            <input type="date" 
+            id="fecha" name="fecha">
+        </div>
+
+        <div>
+            <label for="opciones">Opciones:</label>
+            <div class="option">
+                <label for="opcion1">Dolares</label>
+                <input type="radio" id="opcion1" name="opciones" value="dollars">
+            </div>
+
+            <div class="option">
+                <label for="opcion2">Colones</label>
+                <input type="radio" id="opcion2" name="opciones" value="Colones">
+            </div>
+        </div>
+
+        <div>
+            <label for="pais">Pais:</label>
+            <select name="pais" id="pais">
+                <option value="CR">Costa Rica</option>
+                <option value="US">Estados Unidos</option>
+                <option value="MX">Mexico</option>
+                <option value="ES">España</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="archivo">Archivo:</label>
+            <input type="file" 
+            id="archivo" name="archivo">
+        </div>
+
+        <div>
+            <label for="sabor">Opcion múltiple</label>
+            <div class="option">
+                <label for="sabor">Fresa</label>
+                <input type="checkbox" id="Fresa" name="sabor" value="fresa"> </input>
+            </div>
+        
+             <div class="option">
+                <label for="sabor">Limón</label>
+                <input type="checkbox" id="Fresa" name="sabor" value="fresa"> </input>
+            </div>
+
+             <div class="option">
+                <label for="sabor">Mango</label>
+                <input type="checkbox" id="Fresa" name="sabor" value="fresa"> </input>
+            </div>
+
+        <div>
+            <label for="comentario">Comentario:</label>
+            <textarea name="comentario" 
+            id="comentario" placeholder="Escriba su comentario"></textarea>
+        </div>
+
+         <div class="sendB">
+            <button class="btn" type="submit">Enviar</button>
+            <button class="btn" id="alerta">Alerta</button>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
